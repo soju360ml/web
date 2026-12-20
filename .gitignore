@@ -1,0 +1,15 @@
+virtualEnvironment/
+venv/
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite3
+instance/
+.env
+.env.*
+*.pem
+*.key
+.vscode/
+.DS_Store
+run.zip
+test2.py

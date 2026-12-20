@@ -1,0 +1,16 @@
+<nav>
+    <div>
+        <ul>
+            <li>
+                <a href="{{ url_for('main.index') }}">😊 HOME 😊</a>
+                {% if is_logged_in %}
+                <li>
+                    <form action="{{ url_for('auth.logout') }}" method="POST">
+                        <button type="submit">로그아웃</button>
+                    </form>
+                </li>
+                {% endif %}
+            </li>
+        </ul>
+    </div>
+</nav>

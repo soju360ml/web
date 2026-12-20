@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+{% block title %}main{% endblock %}
+
+{% block content %}
+<body>
+    <div>
+        {% for m in get_flashed_messages() %}
+        <p>{{ m }}</p>
+        {% endfor %}
+        <p>이곳은 메인 페이지입니다.</p>
+    </div>
+</body>
+</html>
+{% endblock %}

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <title>signin</title>
+</head>
+<body>
+    <div class="auth-page">
+        <form method="POST" action="{{ url_for('auth.sign_in')}}">
+            <div>
+                <input type="text" name="id" autofocus>
+            </div>
+            <div>
+                <input type="password" name="pw">
+            </div>
+            <button type="submit" style="display: none; ">Sign In</button>
+            {% for m in get_flashed_messages() %}
+            <p>{{ m }}</p>
+            {% endfor %}
+        </form>
+    </main>
+</body>
+</html>
